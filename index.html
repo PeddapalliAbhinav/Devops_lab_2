@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Profile</h1>
+
+        <!-- Profile Section -->
+        <div class="profile">
+            <img src="Screenshot (72).png" alt="Student Image" class="profile-img" />
+
+            <div class="profile-info">
+                <h2>Abhinav</h2>
+                <p><b>Department:</b> CSE</p>
+                <p><b>College:</b> SR University</p>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <h2>Skills</h2>
+        <ul class="skills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript (Basics)</li>
+            <li>Java</li>
+            <li>Problem Solving</li>
+        </ul>
+
+        <!-- Education Table -->
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Percentage/CGPA</th>
+            </tr>
+            <tr>
+                <td>B.Tech (CSE)</td>
+                <td>SR University</td>
+                <td>2023 - 2027</td>
+                <td>8.5 CGPA</td>
+            </tr>
+            <tr>
+                <td>Intermediate</td>
+                <td>Narayana Junior College</td>
+                <td>2021 - 2023</td>
+                <td>92%</td>
+            </tr>
+            <tr>
+                <td>SSC</td>
+                <td>ST Anns High School</td>
+                <td>2020 - 2021</td>
+                <td>9.8 GPA</td>
+            </tr>
+        </table>
+
+        <!-- Contact Form -->
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" />
+
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+
+            <label>Message:</label>
+            <textarea id="message" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
